@@ -20,4 +20,4 @@ Python, pandas, scikit-learn, XGBoost, Gemini / Vertex AI, Ollama, MCP, pytest, 
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/shajilalarletes) | arletesshajilal@aivancity.education
+[LinkedIn](https://www.linkedin.com/in/shajilalarletes) | arletes.shajilal@aivancity.education
